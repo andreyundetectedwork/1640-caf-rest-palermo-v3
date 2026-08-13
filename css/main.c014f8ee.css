@@ -166,17 +166,19 @@ ul {
 }
 
 .logo-badge {
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background-color: var(--clr-dark);
   color: #ffffff;
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 0.9rem;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
   border: 2px solid var(--clr-azure);
 }
@@ -184,7 +186,7 @@ ul {
 .logo-text {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   line-height: 1.1;
   letter-spacing: -0.02em;
   display: flex;
@@ -192,9 +194,9 @@ ul {
 }
 
 .logo-text small {
-  font-size: 0.65rem;
+  font-size: 0.6rem;
   color: var(--clr-azure);
-  letter-spacing: 0.15em;
+  letter-spacing: 0.12em;
   font-weight: 800;
 }
 
